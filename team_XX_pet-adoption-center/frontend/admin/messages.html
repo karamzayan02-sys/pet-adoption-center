@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Admin side of the Pet Adoption Center">
+  <title>Messages | Admin – Paws &amp; Homes</title>
+  <link rel="icon" type="image/svg+xml" href="../images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body class="admin-body">
+  <header class="navbar admin-nav">
+    <nav class="container">
+      <a href="index.html" class="logo"><img src="../images/favicon.svg" alt="Paw logo"> Paws &amp; Homes <span class="admin-tag">Admin</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Dashboard</a></li>
+        <li><a href="pets.html">Manage pets</a></li>
+        <li><a href="requests.html">Manage requests</a></li>
+        <li><a href="adopters.html">Manage adopters</a></li>
+        <li><a href="messages.html">Messages</a></li>
+        <li><a href="../" class="site-link" target="_blank">View website</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="admin-header">
+      <div>
+        <h1>Messages</h1>
+        <p>Messages sent from the contact form</p>
+      </div>
+      <div class="toolbar">
+        <label for="read-filter">Show</label>
+        <select id="read-filter">
+          <option value="all">All messages</option>
+          <option value="unread">Unread only</option>
+          <option value="read">Read only</option>
+        </select>
+      </div>
+    </div>
+    <div id="message" class="hidden"></div>
+
+    <section class="panel">
+      <div class="panel-head">
+        <h2>Inbox (<span id="unread-count">0</span> unread)</h2>
+      </div>
+      <div class="table-wrap">
+        <table class="table">
+          <thead>
+            <tr><th>#</th><th>Name</th><th>Email</th><th>Message</th><th>Date</th><th>Status</th><th>Actions</th></tr>
+          </thead>
+          <tbody id="messages-body">
+            <tr><td colspan="7" class="loading">Loading...</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="footer-bottom">&copy; <span id="year">2026</span> Paws &amp; Homes – Admin side. MMD302 Web Design project.</p>
+    </div>
+  </footer>
+
+  <script src="../js/common.js"></script>
+  <script src="../js/admin/messages.js"></script>
+</body>
+</html>

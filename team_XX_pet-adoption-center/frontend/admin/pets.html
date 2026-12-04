@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Admin side of the Pet Adoption Center">
+  <title>Manage pets | Admin – Paws &amp; Homes</title>
+  <link rel="icon" type="image/svg+xml" href="../images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body class="admin-body">
+  <header class="navbar admin-nav">
+    <nav class="container">
+      <a href="index.html" class="logo"><img src="../images/favicon.svg" alt="Paw logo"> Paws &amp; Homes <span class="admin-tag">Admin</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Dashboard</a></li>
+        <li><a href="pets.html">Manage pets</a></li>
+        <li><a href="requests.html">Manage requests</a></li>
+        <li><a href="adopters.html">Manage adopters</a></li>
+        <li><a href="messages.html">Messages</a></li>
+        <li><a href="../" class="site-link" target="_blank">View website</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="admin-header">
+      <div>
+        <h1>Manage pets</h1>
+        <p>Add, edit and delete the pets of the center</p>
+      </div>
+    </div>
+    <div id="message" class="hidden"></div>
+
+    <div class="manage-grid">
+      <form id="pet-form" class="form-card" novalidate>
+        <h2 id="form-title">Add a new pet</h2>
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" placeholder="e.g. Max">
+            <small class="error-text" id="name-error"></small>
+          </div>
+          <div class="form-group">
+            <label for="type">Type</label>
+            <select id="type">
+              <option value="">Choose a type</option>
+              <option value="Dog">Dog</option>
+              <option value="Cat">Cat</option>
+              <option value="Rabbit">Rabbit</option>
+              <option value="Bird">Bird</option>
+              <option value="Other">Other</option>
+            </select>
+            <small class="error-text" id="type-error"></small>
+          </div>
+          <div class="form-group">
+            <label for="age">Age (years, 0 = under 1 year)</label>
+            <input type="number" id="age" min="0" max="30" placeholder="0 – 30">
+            <small class="error-text" id="age-error"></small>
+          </div>
+          <div class="form-group">
+            <label for="gender">Gender</label>
+            <select id="gender">
+              <option value="">Choose a gender</option>
+              <option value="Male">Male</option>
+              <option value="Female">Female</option>
+            </select>
+            <small class="error-text" id="gender-error"></small>
+          </div>
+          <div class="form-group">
+            <label for="image_url">Image link</label>
+            <input type="text" id="image_url" placeholder="/images/pets/dog1.svg or https://...">
+            <small class="hint">Ready images: /images/pets/dog1.svg … dog3, cat1 … cat3, rabbit1, bird1</small>
+            <small class="error-text" id="image_url-error"></small>
+            <img id="preview" class="preview-img hidden" alt="Image preview">
+          </div>
+          <div class="form-group">
+            <label for="description">Description</label>
+            <textarea id="description" placeholder="Personality, health, what it likes..."></textarea>
+            <small class="error-text" id="description-error"></small>
+          </div>
+          <div class="form-group checkbox-row">
+            <input type="checkbox" id="adopted">
+            <label for="adopted">Already adopted</label>
+          </div>
+        </div>
+        <div class="form-actions">
+          <button type="submit" class="btn btn-accent" id="save-btn">Add pet</button>
+          <button type="button" class="btn btn-gray hidden" id="cancel-edit">Cancel edit</button>
+        </div>
+      </form>
+
+      <section class="panel">
+        <div class="panel-head">
+          <h2>All pets (<span id="pets-count">0</span>)</h2>
+          <div class="toolbar">
+            <input type="text" id="table-search" placeholder="Search by name...">
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="table">
+            <thead>
+              <tr><th>#</th><th>Photo</th><th>Name</th><th>Type</th><th>Age</th><th>Gender</th><th>Status</th><th>Likes</th><th>Actions</th></tr>
+            </thead>
+            <tbody id="pets-body">
+              <tr><td colspan="9" class="loading">Loading...</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="footer-bottom">&copy; <span id="year">2026</span> Paws &amp; Homes – Admin side. MMD302 Web Design project.</p>
+    </div>
+  </footer>
+
+  <script src="../js/common.js"></script>
+  <script src="../js/admin/manage-pets.js"></script>
+</body>
+</html>

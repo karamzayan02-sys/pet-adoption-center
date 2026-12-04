@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Admin side of the Pet Adoption Center">
+  <title>Dashboard | Admin – Paws &amp; Homes</title>
+  <link rel="icon" type="image/svg+xml" href="../images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body class="admin-body">
+  <header class="navbar admin-nav">
+    <nav class="container">
+      <a href="index.html" class="logo"><img src="../images/favicon.svg" alt="Paw logo"> Paws &amp; Homes <span class="admin-tag">Admin</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Dashboard</a></li>
+        <li><a href="pets.html">Manage pets</a></li>
+        <li><a href="requests.html">Manage requests</a></li>
+        <li><a href="adopters.html">Manage adopters</a></li>
+        <li><a href="messages.html">Messages</a></li>
+        <li><a href="../" class="site-link" target="_blank">View website</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="admin-header">
+      <div>
+        <h1>Dashboard</h1>
+        <p>An overview of the center today</p>
+      </div>
+      <button type="button" class="btn btn-outline btn-small" id="refresh-btn">Refresh</button>
+    </div>
+    <div id="message" class="hidden"></div>
+
+    <section class="stats">
+      <div class="stat-card">
+        <div class="stat-icon">&#128062;</div>
+        <div><div class="stat-number" id="stat-available">–</div><div class="stat-label">Pets available</div></div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon">&#127968;</div>
+        <div><div class="stat-number" id="stat-adopted">–</div><div class="stat-label">Adopted</div></div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon">&#9203;</div>
+        <div><div class="stat-number" id="stat-pending">–</div><div class="stat-label">Pending requests</div></div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon">&#128101;</div>
+        <div><div class="stat-number" id="stat-adopters">–</div><div class="stat-label">Adopters</div></div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <h2>Latest 5 requests</h2>
+        <a href="requests.html" class="btn btn-small">Manage requests</a>
+      </div>
+      <div class="table-wrap">
+        <table class="table">
+          <thead>
+            <tr><th>#</th><th>Pet</th><th>Adopter</th><th>Phone</th><th>Home type</th><th>Date</th><th>Status</th></tr>
+          </thead>
+          <tbody id="latest-body">
+            <tr><td colspan="7" class="loading">Loading...</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <h2>Quick summary</h2>
+      </div>
+      <ul class="card-info">
+        <li>Total pets: <strong id="stat-total-pets">–</strong></li>
+        <li>Total requests: <strong id="stat-total-requests">–</strong></li>
+        <li>Unread messages: <strong id="stat-unread">–</strong></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="footer-bottom">&copy; <span id="year">2026</span> Paws &amp; Homes – Admin side. MMD302 Web Design project.</p>
+    </div>
+  </footer>
+
+  <script src="../js/common.js"></script>
+  <script src="../js/admin/dashboard.js"></script>
+</body>
+</html>

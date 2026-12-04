@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Follow the status of your adoption requests.">
+  <title>My requests | Paws &amp; Homes – Pet Adoption Center</title>
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="navbar">
+    <nav class="container">
+      <a href="index.html" class="logo"><img src="images/favicon.svg" alt="Paw logo"> Paws <span>&amp;</span> Homes</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="pets.html">Pets</a></li>
+        <li><a href="adopt.html">Adopt me</a></li>
+        <li><a href="my-requests.html">My requests</a></li>
+        <li><a href="contact.html">About &amp; Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <h1>My requests</h1>
+        <p>Enter the phone number you used in the adoption form</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <form id="search-form" class="form-card search-box" novalidate>
+          <div class="form-group">
+            <label for="search">Phone number (or your full name)</label>
+            <input type="text" id="search" placeholder="01xxxxxxxxx">
+            <small class="error-text" id="search-error"></small>
+          </div>
+          <div class="form-group">
+            <label>&nbsp;</label>
+            <button type="submit" class="btn">Show my requests</button>
+          </div>
+        </form>
+
+        <div class="section">
+          <div id="message" class="hidden"></div>
+          <div id="results" class="table-wrap hidden">
+            <table class="table">
+              <thead>
+                <tr>
+                  <th>Request #</th>
+                  <th>Pet</th>
+                  <th>Home type</th>
+                  <th>Date</th>
+                  <th>Status</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody id="requests-body"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Paws &amp; Homes</h4>
+          <p>A pet adoption center that helps dogs, cats, rabbits and birds find loving forever homes.</p>
+        </div>
+        <div>
+          <h4>Quick links</h4>
+          <ul>
+            <li><a href="pets.html">Browse pets</a></li>
+            <li><a href="adopt.html">Adopt me</a></li>
+            <li><a href="my-requests.html">My requests</a></li>
+            <li><a href="contact.html">Contact us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Visit us</h4>
+          <ul>
+            <li>15 El Nasr Road, Cairo</li>
+            <li>0223456789</li>
+            <li>hello@pawsandhomes.com</li>
+          </ul>
+        </div>
+      </div>
+      <p class="footer-bottom">&copy; <span id="year">2026</span> Paws &amp; Homes – Pet Adoption Center. MMD302 Web Design project.</p>
+    </div>
+  </footer>
+
+  <script src="js/common.js"></script>
+  <script src="js/my-requests.js"></script>
+</body>
+</html>

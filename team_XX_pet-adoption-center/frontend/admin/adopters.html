@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Admin side of the Pet Adoption Center">
+  <title>Manage adopters | Admin – Paws &amp; Homes</title>
+  <link rel="icon" type="image/svg+xml" href="../images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body class="admin-body">
+  <header class="navbar admin-nav">
+    <nav class="container">
+      <a href="index.html" class="logo"><img src="../images/favicon.svg" alt="Paw logo"> Paws &amp; Homes <span class="admin-tag">Admin</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Dashboard</a></li>
+        <li><a href="pets.html">Manage pets</a></li>
+        <li><a href="requests.html">Manage requests</a></li>
+        <li><a href="adopters.html">Manage adopters</a></li>
+        <li><a href="messages.html">Messages</a></li>
+        <li><a href="../" class="site-link" target="_blank">View website</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="admin-header">
+      <div>
+        <h1>Manage adopters</h1>
+        <p>People who asked to adopt a pet</p>
+      </div>
+    </div>
+    <div id="message" class="hidden"></div>
+
+    <div class="manage-grid">
+      <form id="adopter-form" class="form-card" novalidate>
+        <h2 id="form-title">Add a new adopter</h2>
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="name">Full name</label>
+            <input type="text" id="name" placeholder="e.g. Sara Mahmoud">
+            <small class="error-text" id="name-error"></small>
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone</label>
+            <input type="tel" id="phone" placeholder="01xxxxxxxxx" maxlength="11">
+            <small class="error-text" id="phone-error"></small>
+          </div>
+          <div class="form-group">
+            <label for="address">Address</label>
+            <input type="text" id="address" placeholder="Street, area, city">
+            <small class="error-text" id="address-error"></small>
+          </div>
+        </div>
+        <div class="form-actions">
+          <button type="submit" class="btn btn-accent" id="save-btn">Add adopter</button>
+          <button type="button" class="btn btn-gray hidden" id="cancel-edit">Cancel edit</button>
+        </div>
+      </form>
+
+      <section class="panel">
+        <div class="panel-head">
+          <h2>All adopters (<span id="adopters-count">0</span>)</h2>
+          <div class="toolbar">
+            <input type="text" id="table-search" placeholder="Search by name or phone...">
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="table">
+            <thead>
+              <tr><th>#</th><th>Name</th><th>Phone</th><th>Address</th><th>Requests</th><th>Actions</th></tr>
+            </thead>
+            <tbody id="adopters-body">
+              <tr><td colspan="6" class="loading">Loading...</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="footer-bottom">&copy; <span id="year">2026</span> Paws &amp; Homes – Admin side. MMD302 Web Design project.</p>
+    </div>
+  </footer>
+
+  <script src="../js/common.js"></script>
+  <script src="../js/admin/manage-adopters.js"></script>
+</body>
+</html>

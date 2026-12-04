@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Everything about this pet.">
+  <title>Pet details | Paws &amp; Homes – Pet Adoption Center</title>
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="navbar">
+    <nav class="container">
+      <a href="index.html" class="logo"><img src="images/favicon.svg" alt="Paw logo"> Paws <span>&amp;</span> Homes</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="pets.html">Pets</a></li>
+        <li><a href="adopt.html">Adopt me</a></li>
+        <li><a href="my-requests.html">My requests</a></li>
+        <li><a href="contact.html">About &amp; Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <a href="pets.html" class="back-link">&larr; Back to all pets</a>
+        <div id="message" class="hidden"></div>
+        <article id="details" class="details hidden">
+          <div class="details-image" id="details-image"></div>
+          <div class="details-info">
+            <div id="details-status"></div>
+            <h2 id="details-name"></h2>
+            <p class="description" id="details-description"></p>
+            <table class="info-table">
+              <tbody>
+                <tr><th>Type</th><td id="details-type"></td></tr>
+                <tr><th>Age</th><td id="details-age"></td></tr>
+                <tr><th>Gender</th><td id="details-gender"></td></tr>
+                <tr><th>Pet number</th><td id="details-id"></td></tr>
+                <tr><th>Likes</th><td id="details-likes"></td></tr>
+              </tbody>
+            </table>
+            <div class="details-actions" id="details-actions"></div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Paws &amp; Homes</h4>
+          <p>A pet adoption center that helps dogs, cats, rabbits and birds find loving forever homes.</p>
+        </div>
+        <div>
+          <h4>Quick links</h4>
+          <ul>
+            <li><a href="pets.html">Browse pets</a></li>
+            <li><a href="adopt.html">Adopt me</a></li>
+            <li><a href="my-requests.html">My requests</a></li>
+            <li><a href="contact.html">Contact us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Visit us</h4>
+          <ul>
+            <li>15 El Nasr Road, Cairo</li>
+            <li>0223456789</li>
+            <li>hello@pawsandhomes.com</li>
+          </ul>
+        </div>
+      </div>
+      <p class="footer-bottom">&copy; <span id="year">2026</span> Paws &amp; Homes – Pet Adoption Center. MMD302 Web Design project.</p>
+    </div>
+  </footer>
+
+  <script src="js/common.js"></script>
+  <script src="js/pet-details.js"></script>
+</body>
+</html>

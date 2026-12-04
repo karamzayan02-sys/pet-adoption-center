@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Adopt a pet and give it a loving home.">
+  <title>Home | Paws &amp; Homes – Pet Adoption Center</title>
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="navbar">
+    <nav class="container">
+      <a href="index.html" class="logo"><img src="images/favicon.svg" alt="Paw logo"> Paws <span>&amp;</span> Homes</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="pets.html">Pets</a></li>
+        <li><a href="adopt.html">Adopt me</a></li>
+        <li><a href="my-requests.html">My requests</a></li>
+        <li><a href="contact.html">About &amp; Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div>
+          <h1>Give a pet a <span>forever home</span></h1>
+          <p>Dogs, cats, rabbits and birds are waiting for a family like yours. Browse our pets, send an adoption request in two minutes and follow its status online.</p>
+          <div class="hero-buttons">
+            <a href="pets.html" class="btn btn-accent">Meet the pets</a>
+            <a href="#how" class="btn btn-outline">How it works</a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img src="images/hero.svg" alt="A happy dog and cat">
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-title">
+          <h2>Newest friends</h2>
+          <p>The latest 3 pets who arrived at our center</p>
+        </div>
+        <div id="message" class="hidden"></div>
+        <div id="latest-pets" class="cards cards-fit">
+          <p class="loading">Loading pets...</p>
+        </div>
+        <div class="form-actions">
+          <a href="pets.html" class="btn btn-outline">See all pets</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="how">
+      <div class="container">
+        <div class="section-title">
+          <h2>How it works</h2>
+          <p>Adopting a pet takes four simple steps</p>
+        </div>
+        <ol class="steps">
+          <li class="step">
+            <div class="step-icon">1</div>
+            <h3>Browse</h3>
+            <p>Look at our pets and filter by type, age and gender.</p>
+          </li>
+          <li class="step">
+            <div class="step-icon">2</div>
+            <h3>Choose</h3>
+            <p>Open the pet's page to read all about it and press "Adopt me".</p>
+          </li>
+          <li class="step">
+            <div class="step-icon">3</div>
+            <h3>Request</h3>
+            <p>Fill in the short adoption form and get your request number.</p>
+          </li>
+          <li class="step">
+            <div class="step-icon">4</div>
+            <h3>Take it home</h3>
+            <p>Follow your request in "My requests" until it is approved.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Paws &amp; Homes</h4>
+          <p>A pet adoption center that helps dogs, cats, rabbits and birds find loving forever homes.</p>
+        </div>
+        <div>
+          <h4>Quick links</h4>
+          <ul>
+            <li><a href="pets.html">Browse pets</a></li>
+            <li><a href="adopt.html">Adopt me</a></li>
+            <li><a href="my-requests.html">My requests</a></li>
+            <li><a href="contact.html">Contact us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Visit us</h4>
+          <ul>
+            <li>15 El Nasr Road, Cairo</li>
+            <li>0223456789</li>
+            <li>hello@pawsandhomes.com</li>
+          </ul>
+        </div>
+      </div>
+      <p class="footer-bottom">&copy; <span id="year">2026</span> Paws &amp; Homes – Pet Adoption Center. MMD302 Web Design project.</p>
+    </div>
+  </footer>
+
+  <script src="js/common.js"></script>
+  <script src="js/pet-card.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

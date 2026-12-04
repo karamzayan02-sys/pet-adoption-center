@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="About the center and how to contact us.">
+  <title>About & Contact | Paws &amp; Homes – Pet Adoption Center</title>
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="navbar">
+    <nav class="container">
+      <a href="index.html" class="logo"><img src="images/favicon.svg" alt="Paw logo"> Paws <span>&amp;</span> Homes</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="pets.html">Pets</a></li>
+        <li><a href="adopt.html">Adopt me</a></li>
+        <li><a href="my-requests.html">My requests</a></li>
+        <li><a href="contact.html">About &amp; Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <h1>About &amp; Contact</h1>
+        <p>Who we are and how to reach us</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-title">
+          <h2>About Paws &amp; Homes</h2>
+          <p>Since 2018 we have helped more than 1,200 pets find a family.</p>
+        </div>
+        <div class="about-grid">
+          <div class="about-box">
+            <h3>Our mission</h3>
+            <p>We rescue stray and abandoned pets, give them medical care and find each one a safe and loving home.</p>
+          </div>
+          <div class="about-box">
+            <h3>What we offer</h3>
+            <ul>
+              <li>Vaccinated and checked pets</li>
+              <li>Free first visit to our vet</li>
+              <li>Advice for new pet owners</li>
+              <li>Follow-up after adoption</li>
+            </ul>
+          </div>
+          <div class="about-box">
+            <h3>Opening hours</h3>
+            <table class="hours-table">
+              <tbody>
+                <tr><td>Saturday – Thursday</td><td>10:00 – 20:00</td></tr>
+                <tr><td>Friday</td><td>14:00 – 20:00</td></tr>
+                <tr><td>Public holidays</td><td>Closed</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container two-cols">
+        <form id="contact-form" class="form-card" novalidate>
+          <h2>Send us a message</h2>
+          <br>
+          <div id="message" class="hidden"></div>
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="name">Your name</label>
+              <input type="text" id="name" placeholder="Your full name">
+              <small class="error-text" id="name-error"></small>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" placeholder="name@mail.com">
+              <small class="error-text" id="email-error"></small>
+            </div>
+            <div class="form-group full">
+              <label for="text">Message</label>
+              <textarea id="text" placeholder="Write your message (at least 10 characters)"></textarea>
+              <small class="error-text" id="text-error"></small>
+            </div>
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="btn btn-accent">Send message</button>
+          </div>
+        </form>
+        <aside class="side-box">
+          <h3>Contact details</h3>
+          <ul>
+            <li>Address: 15 El Nasr Road, Cairo</li>
+            <li>Phone: 0223456789</li>
+            <li>Email: hello@pawsandhomes.com</li>
+          </ul>
+          <br>
+          <h3>Want to help?</h3>
+          <p class="hint">You can volunteer, donate food or foster a pet. Send us a message and we will reply soon.</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Paws &amp; Homes</h4>
+          <p>A pet adoption center that helps dogs, cats, rabbits and birds find loving forever homes.</p>
+        </div>
+        <div>
+          <h4>Quick links</h4>
+          <ul>
+            <li><a href="pets.html">Browse pets</a></li>
+            <li><a href="adopt.html">Adopt me</a></li>
+            <li><a href="my-requests.html">My requests</a></li>
+            <li><a href="contact.html">Contact us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Visit us</h4>
+          <ul>
+            <li>15 El Nasr Road, Cairo</li>
+            <li>0223456789</li>
+            <li>hello@pawsandhomes.com</li>
+          </ul>
+        </div>
+      </div>
+      <p class="footer-bottom">&copy; <span id="year">2026</span> Paws &amp; Homes – Pet Adoption Center. MMD302 Web Design project.</p>
+    </div>
+  </footer>
+
+  <script src="js/common.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>
